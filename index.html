@@ -355,6 +355,24 @@
         height: 100%;
       }
 
+      .project-card-link {
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        height: 100%;
+        color: inherit;
+      }
+
+      .project-card-link:focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 4px;
+      }
+
+      .project-card-link:hover .project-detail-link {
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
+
       .project-media {
         position: relative;
         height: 220px;
@@ -384,6 +402,16 @@
       .project-card p {
         margin: 0 0 18px;
         color: var(--muted);
+      }
+
+      .project-detail-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        margin-top: 18px;
+        color: var(--accent);
+        font-size: 0.9rem;
+        font-weight: 700;
       }
 
       .tag-row {
@@ -706,93 +734,108 @@
           </div>
           <div class="projects-grid">
             <article class="project-card">
-              <div class="project-media">
-                <img src="/images/projects/gps-denied-drone-navigation.jpg" alt="GPS-Denied Drone Navigation" onerror="this.style.display='none'; this.parentElement.querySelector('.project-placeholder').style.display='flex';" />
-                <div class="project-placeholder">Project image placeholder</div>
-              </div>
-              <div class="card">
-                <h3>GPS-Denied Drone Navigation</h3>
-                <p>
-                  [PLACEHOLDER: project objective, navigation method, your contribution, and test results]
-                </p>
-                <div class="tag-row">
-                  <span class="tag">Aerospace</span>
-                  <span class="tag">Navigation</span>
-                  <span class="tag">Controls</span>
+              <a class="project-card-link" href="./projects/gps-denied-drone-navigation/index.html">
+                <div class="project-media">
+                  <img src="/images/projects/gps-denied-drone-navigation.jpg" alt="GPS-Denied Drone Navigation" onerror="this.style.display='none'; this.parentElement.querySelector('.project-placeholder').style.display='flex';" />
+                  <div class="project-placeholder">Project image placeholder</div>
                 </div>
-              </div>
+                <div class="card">
+                  <h3>GPS-Denied Drone Navigation</h3>
+                  <p>
+                    [PLACEHOLDER: project objective, navigation method, your contribution, and test results]
+                  </p>
+                  <div class="tag-row">
+                    <span class="tag">Aerospace</span>
+                    <span class="tag">Navigation</span>
+                    <span class="tag">Controls</span>
+                  </div>
+                  <span class="project-detail-link">View project <span aria-hidden="true">&rarr;</span></span>
+                </div>
+              </a>
             </article>
 
             <article class="project-card">
-              <div class="project-media">
-                <img src="/images/projects/esp32-smart-alarm-clock.jpg" alt="ESP32 Smart Alarm Clock home system" onerror="this.style.display='none'; this.parentElement.querySelector('.project-placeholder').style.display='flex';" />
-                <div class="project-placeholder">Project image placeholder</div>
-              </div>
-              <div class="card">
-                <h3>ESP32 Smart Alarm Clock / Home System</h3>
-                <p>
-                  [PLACEHOLDER: system functions, your hardware and software contributions, and test results]
-                </p>
-                <div class="tag-row">
-                  <span class="tag">ESP32</span>
-                  <span class="tag">Embedded</span>
-                  <span class="tag">Arduino</span>
+              <a class="project-card-link" href="./projects/esp32-smart-alarm-clock/index.html">
+                <div class="project-media">
+                  <img src="/images/projects/esp32-smart-alarm-clock.jpg" alt="ESP32 Smart Alarm Clock home system" onerror="this.style.display='none'; this.parentElement.querySelector('.project-placeholder').style.display='flex';" />
+                  <div class="project-placeholder">Project image placeholder</div>
                 </div>
-              </div>
+                <div class="card">
+                  <h3>ESP32 Smart Alarm Clock / Home System</h3>
+                  <p>
+                    [PLACEHOLDER: system functions, your hardware and software contributions, and test results]
+                  </p>
+                  <div class="tag-row">
+                    <span class="tag">ESP32</span>
+                    <span class="tag">Embedded</span>
+                    <span class="tag">Arduino</span>
+                  </div>
+                  <span class="project-detail-link">View project <span aria-hidden="true">&rarr;</span></span>
+                </div>
+              </a>
             </article>
 
             <article class="project-card">
-              <div class="project-media">
-                <img src="/images/projects/planar-vtol-control.jpg" alt="Planar VTOL control project" onerror="this.style.display='none'; this.parentElement.querySelector('.project-placeholder').style.display='flex';" />
-                <div class="project-placeholder">Project image placeholder</div>
-              </div>
-              <div class="card">
-                <h3>Planar VTOL Control Project</h3>
-                <p>
-                  [PLACEHOLDER: control approach, your implementation, and test results]
-                </p>
-                <div class="tag-row">
-                  <span class="tag">Controls</span>
-                  <span class="tag">Aerospace</span>
-                  <span class="tag">MATLAB</span>
+              <a class="project-card-link" href="./projects/planar-vtol-control/index.html">
+                <div class="project-media">
+                  <img src="/images/projects/planar-vtol-control.jpg" alt="Planar VTOL control project" onerror="this.style.display='none'; this.parentElement.querySelector('.project-placeholder').style.display='flex';" />
+                  <div class="project-placeholder">Project image placeholder</div>
                 </div>
-              </div>
+                <div class="card">
+                  <h3>Planar VTOL Control Project</h3>
+                  <p>
+                    [PLACEHOLDER: control approach, your implementation, and test results]
+                  </p>
+                  <div class="tag-row">
+                    <span class="tag">Controls</span>
+                    <span class="tag">Aerospace</span>
+                    <span class="tag">MATLAB</span>
+                  </div>
+                  <span class="project-detail-link">View project <span aria-hidden="true">&rarr;</span></span>
+                </div>
+              </a>
             </article>
 
             <article class="project-card">
-              <div class="project-media">
-                <img src="/images/projects/airfoil-aerodynamics-analysis.jpg" alt="Airfoil and aerodynamics analysis" onerror="this.style.display='none'; this.parentElement.querySelector('.project-placeholder').style.display='flex';" />
-                <div class="project-placeholder">Project image placeholder</div>
-              </div>
-              <div class="card">
-                <h3>Airfoil / Aerodynamics Analysis</h3>
-                <p>
-                  [PLACEHOLDER: airfoils and conditions analyzed, methods and tools, and key findings]
-                </p>
-                <div class="tag-row">
-                  <span class="tag">XFOIL</span>
-                  <span class="tag">Aerodynamics</span>
-                  <span class="tag">MATLAB</span>
+              <a class="project-card-link" href="./projects/airfoil-aerodynamics-analysis/index.html">
+                <div class="project-media">
+                  <img src="/images/projects/airfoil-aerodynamics-analysis.jpg" alt="Airfoil and aerodynamics analysis" onerror="this.style.display='none'; this.parentElement.querySelector('.project-placeholder').style.display='flex';" />
+                  <div class="project-placeholder">Project image placeholder</div>
                 </div>
-              </div>
+                <div class="card">
+                  <h3>Airfoil / Aerodynamics Analysis</h3>
+                  <p>
+                    [PLACEHOLDER: airfoils and conditions analyzed, methods and tools, and key findings]
+                  </p>
+                  <div class="tag-row">
+                    <span class="tag">XFOIL</span>
+                    <span class="tag">Aerodynamics</span>
+                    <span class="tag">MATLAB</span>
+                  </div>
+                  <span class="project-detail-link">View project <span aria-hidden="true">&rarr;</span></span>
+                </div>
+              </a>
             </article>
 
             <article class="project-card">
-              <div class="project-media">
-                <img src="/images/projects/aqu sense-uvc-clean-room.jpg" alt="AquiSense UV-C clean room design" onerror="this.style.display='none'; this.parentElement.querySelector('.project-placeholder').style.display='flex';" />
-                <div class="project-placeholder">Project image placeholder</div>
-              </div>
-              <div class="card">
-                <h3>AquiSense UV-C Clean Room</h3>
-                <p>
-                  Designed a 10 × 12 ft UV-C clean room with production operations, employee protection, and storage for approximately $16,000 in UV-C lamps in mind.
-                </p>
-                <div class="tag-row">
-                  <span class="tag">CAD</span>
-                  <span class="tag">Design</span>
-                  <span class="tag">Manufacturing</span>
+              <a class="project-card-link" href="./projects/aquisense-uv-c-clean-room/index.html">
+                <div class="project-media">
+                  <img src="/images/projects/aqu sense-uvc-clean-room.jpg" alt="AquiSense UV-C clean room design" onerror="this.style.display='none'; this.parentElement.querySelector('.project-placeholder').style.display='flex';" />
+                  <div class="project-placeholder">Project image placeholder</div>
                 </div>
-              </div>
+                <div class="card">
+                  <h3>AquiSense UV-C Clean Room</h3>
+                  <p>
+                    Designed a 10 × 12 ft UV-C clean room with production operations, employee protection, and storage for approximately $16,000 in UV-C lamps in mind.
+                  </p>
+                  <div class="tag-row">
+                    <span class="tag">CAD</span>
+                    <span class="tag">Design</span>
+                    <span class="tag">Manufacturing</span>
+                  </div>
+                  <span class="project-detail-link">View project <span aria-hidden="true">&rarr;</span></span>
+                </div>
+              </a>
             </article>
           </div>
         </div>
@@ -877,7 +920,7 @@
             <div class="card">
               <ul class="contact-list">
                 <li><span class="contact-label">Email</span><span>tyler.huffmire@gmail.com</span></li>
-                <li><span class="contact-label">Phone</span><span>(714) 274-5601</span></li>
+                <!-- <li><span class="contact-label">Phone</span><span>(714) 274-5601</span></li> -->
                 <li><span class="contact-label">LinkedIn</span><a href="https://www.linkedin.com/in/tyler-huffmire/" target="_blank" rel="noopener noreferrer">linkedin.com/in/tyler-huffmire/</a></li>
                 <li><span class="contact-label">Location</span><span>Provo, UT</span></li>
               </ul>
